@@ -1,0 +1,23 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "module": "CommonJS",
+        "moduleResolution": "node",
+        "resolveJsonModule": true,
+        "esModuleInterop": true,
+        "strict": true,
+        "baseUrl": ".",
+        "outDir": "./dist"
+    },
+    "include": [
+        "tests/**/*.ts",
+        "pages/**/*.ts",
+        "actions/**/*.ts",
+        "fixtures/**/*.ts",
+        "testdata/**/*.json"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist"
+    ]
+}

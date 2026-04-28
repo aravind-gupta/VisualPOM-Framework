@@ -1,0 +1,26 @@
+{
+    "baseUrl": "https://practice.qabrains.com/registration",
+
+    "dropdowns": {
+        "countries": [  
+            "India",
+            "United States",
+            "United Kingdom",
+            "Canada",
+            "Australia"
+        ],
+        "accountTypes": [
+            "Private Job",
+            "Engineer"
+        ]
+    },
+
+    "validUser": {
+        "name"           : "Arvind Gupta",
+        "country"        : "India",
+        "accountType"    : "Private Job",
+        "email"          : "arvindkumarg077@gmail.com",
+        "password"       : "Test@1234",
+        "confirmPassword": "Test@1234"
+    }
+}
